@@ -12,7 +12,7 @@ HyroTrader has no standing discount code. Its offers are campaigns, each with it
 ## Latest HyroTrader deal: Hyro Instant Launch 15% Off First 30
 
 - Published: 2026-11-06
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 15% off
 - Scope: Hyro Instant Accounts (First 30 Purchases)
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
@@ -26,7 +26,7 @@ HyroTrader has no standing discount code. Its offers are campaigns, and each cam
 
 **How much is the current HyroTrader deal?**
 
-**Hyro Instant Launch 15% Off First 30** — published 2026-11-06. Offer ends: Limited time. The offer is 15% off.
+**Hyro Instant Launch 15% Off First 30** — published 2026-11-06. Offer ends: Ended. The offer is 15% off.
 
 ---
 
@@ -38,7 +38,7 @@ Total deals tracked: **8**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-06 | HyroTrader: Hyro Instant Launch 15% Off First 30 | 15% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-hyro-instant-launch-15-off/) |
+| 2026-11-06 | HyroTrader: Hyro Instant Launch 15% Off First 30 | 15% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-hyro-instant-launch-15-off/) |
 | 2026-10-24 | HyroTrader: Halloween cut of 15% on every challenge fee | 15% off | 2026-10-31 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-halloween-15-off-all-challenges/) |
 | 2026-09-18 | HyroTrader: 10% Discount on Evaluation Accounts | 10% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-10-off-challenges/) |
 | 2026-06-23 | HyroTrader: 10% Discount on Updated Challenge Pricing | 10% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/hyrotrader/hyrotrader-10-discount-pricing-update/) |
